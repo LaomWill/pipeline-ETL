@@ -1,0 +1,301 @@
+product_id,product_name,category,price
+1,Produto Nihil 1,Livros,565.54
+2,Produto Debitis 2,Livros,1382.4
+3,Produto Sed 3,Vestuário,706.29
+4,Produto Perferendis 4,Eletrônicos,3386.73
+5,Produto Esse 5,Esportes,443.82
+6,Produto Repellat 6,Beleza,168.6
+7,Produto Velit 7,Eletrônicos,1101.0
+8,Produto Quibusdam 8,Esportes,3014.07
+9,Produto Temporibus 9,Esportes,1002.2
+10,Produto Quasi 10,Livros,3509.61
+11,Produto Reprehenderit 11,Beleza,1110.0
+12,Produto Fugit 12,Esportes,1398.17
+13,Produto Consequuntur 13,Eletrônicos,3796.45
+14,Produto Expedita 14,Vestuário,3493.72
+15,Produto Dolore 15,Casa e Decoração,1396.58
+16,Produto Corporis 16,Vestuário,4786.49
+17,Produto Accusamus 17,Casa e Decoração,520.03
+18,Produto Rem 18,Beleza,492.61
+19,Produto Occaecati 19,Casa e Decoração,3022.59
+20,Produto Delectus 20,Eletrônicos,3651.36
+21,Produto Assumenda 21,Esportes,632.88
+22,Produto Voluptas 22,Beleza,403.21
+23,Produto Doloribus 23,Casa e Decoração,4148.73
+24,Produto Cum 24,Esportes,4428.4
+25,Produto Perferendis 25,Casa e Decoração,2890.99
+26,Produto Aperiam 26,Livros,357.08
+27,Produto Perferendis 27,Livros,1147.21
+28,Produto Itaque 28,Casa e Decoração,4926.26
+29,Produto Incidunt 29,Vestuário,4333.75
+30,Produto Quas 30,Beleza,1397.09
+31,Produto Laudantium 31,Livros,4172.21
+32,Produto Earum 32,Vestuário,1857.2
+33,Produto Illo 33,Vestuário,3354.17
+34,Produto Suscipit 34,Livros,4683.91
+35,Produto Voluptatum 35,Livros,366.3
+36,Produto Neque 36,Livros,863.98
+37,Produto Maxime 37,Livros,1231.61
+38,Produto Labore 38,Beleza,1903.48
+39,Produto Optio 39,Livros,3443.93
+40,Produto Reprehenderit 40,Vestuário,3426.23
+41,Produto Delectus 41,Eletrônicos,1152.95
+42,Produto Debitis 42,Eletrônicos,4027.18
+43,Produto Amet 43,Beleza,1346.03
+44,Produto Exercitationem 44,Vestuário,4566.55
+45,Produto Accusamus 45,Esportes,4383.07
+46,Produto Animi 46,Casa e Decoração,1071.01
+47,Produto Incidunt 47,Beleza,1984.2
+48,Produto Hic 48,Livros,2299.67
+49,Produto Reiciendis 49,Casa e Decoração,706.76
+50,Produto Non 50,Livros,2811.23
+51,Produto Incidunt 51,Casa e Decoração,3737.6
+52,Produto Modi 52,Beleza,4490.14
+53,Produto At 53,Beleza,1816.36
+54,Produto Dignissimos 54,Vestuário,2552.54
+55,Produto Similique 55,Eletrônicos,3781.35
+56,Produto Et 56,Eletrônicos,772.68
+57,Produto Reiciendis 57,Vestuário,3962.48
+58,Produto Asperiores 58,Beleza,2986.08
+59,Produto Aliquam 59,Beleza,1914.28
+60,Produto Dicta 60,Beleza,2650.28
+61,Produto Magnam 61,Esportes,4305.29
+62,Produto Corrupti 62,Eletrônicos,3404.61
+63,Produto Deleniti 63,Eletrônicos,3411.73
+64,Produto Cum 64,Esportes,3756.88
+65,Produto Enim 65,Livros,1707.48
+66,Produto Officiis 66,Casa e Decoração,2179.48
+67,Produto Iusto 67,Beleza,26.19
+68,Produto Mollitia 68,Livros,4380.51
+69,Produto Magnam 69,Casa e Decoração,4859.72
+70,Produto Quia 70,Vestuário,2543.33
+71,Produto Voluptatibus 71,Eletrônicos,4353.89
+72,Produto Saepe 72,Casa e Decoração,4209.93
+73,Produto Mollitia 73,Esportes,3048.76
+74,Produto Eaque 74,Vestuário,1875.83
+75,Produto Iure 75,Vestuário,2701.5
+76,Produto Reprehenderit 76,Esportes,4593.28
+77,Produto Labore 77,Esportes,1627.54
+78,Produto Sunt 78,Eletrônicos,568.22
+79,Produto Veritatis 79,Casa e Decoração,4394.82
+80,Produto Optio 80,Casa e Decoração,1204.87
+81,Produto A 81,Vestuário,4391.27
+82,Produto Quos 82,Eletrônicos,437.41
+83,Produto Non 83,Beleza,4081.96
+84,Produto Beatae 84,Esportes,3831.51
+85,Produto Rem 85,Vestuário,3302.16
+86,Produto Similique 86,Esportes,833.98
+87,Produto Esse 87,Esportes,4363.44
+88,Produto Atque 88,Beleza,4822.17
+89,Produto Facilis 89,Esportes,3778.77
+90,Produto Voluptatibus 90,Livros,1013.74
+91,Produto Magni 91,Casa e Decoração,2000.97
+92,Produto Quod 92,Livros,3252.89
+93,Produto In 93,Beleza,4499.07
+94,Produto Eaque 94,Beleza,613.81
+95,Produto Facilis 95,Vestuário,329.49
+96,Produto Voluptatem 96,Eletrônicos,2945.66
+97,Produto Itaque 97,Vestuário,2946.32
+98,Produto Nam 98,Eletrônicos,364.26
+99,Produto Molestias 99,Livros,303.78
+100,Produto Est 100,Eletrônicos,4528.05
+101,Produto Blanditiis 101,Casa e Decoração,363.58
+102,Produto Aut 102,Vestuário,1399.6
+103,Produto Et 103,Beleza,1079.04
+104,Produto Quis 104,Vestuário,3619.53
+105,Produto Quo 105,Esportes,2885.3
+106,Produto Maxime 106,Vestuário,3925.25
+107,Produto Architecto 107,Beleza,960.15
+108,Produto Enim 108,Eletrônicos,3298.32
+109,Produto Impedit 109,Casa e Decoração,2123.66
+110,Produto Ducimus 110,Beleza,4320.55
+111,Produto Eaque 111,Eletrônicos,3370.09
+112,Produto Nemo 112,Livros,501.11
+113,Produto Dolore 113,Beleza,3643.79
+114,Produto Velit 114,Eletrônicos,1250.8
+115,Produto Deleniti 115,Vestuário,2686.07
+116,Produto Aliquid 116,Vestuário,2115.19
+117,Produto Expedita 117,Casa e Decoração,2318.51
+118,Produto Earum 118,Eletrônicos,2221.22
+119,Produto Ipsa 119,Esportes,498.56
+120,Produto Officia 120,Livros,4996.42
+121,Produto Illum 121,Eletrônicos,4845.29
+122,Produto Ducimus 122,Vestuário,839.89
+123,Produto Fuga 123,Beleza,2411.98
+124,Produto Nemo 124,Beleza,4513.19
+125,Produto Eos 125,Vestuário,1901.08
+126,Produto Ullam 126,Beleza,1333.36
+127,Produto Corrupti 127,Beleza,1433.39
+128,Produto Ad 128,Livros,4787.02
+129,Produto Incidunt 129,Esportes,3312.74
+130,Produto Eveniet 130,Beleza,782.44
+131,Produto Ut 131,Casa e Decoração,1096.33
+132,Produto Odio 132,Eletrônicos,2900.11
+133,Produto Repellendus 133,Esportes,314.18
+134,Produto Nesciunt 134,Casa e Decoração,295.25
+135,Produto Quae 135,Esportes,2389.17
+136,Produto Voluptate 136,Esportes,795.59
+137,Produto Veniam 137,Esportes,409.76
+138,Produto Unde 138,Vestuário,351.92
+139,Produto Nam 139,Eletrônicos,3379.31
+140,Produto Quis 140,Vestuário,2024.84
+141,Produto Aliquam 141,Esportes,1238.61
+142,Produto Aliquid 142,Esportes,208.31
+143,Produto Quod 143,Eletrônicos,2101.93
+144,Produto Totam 144,Esportes,2830.48
+145,Produto Ipsam 145,Casa e Decoração,4674.18
+146,Produto Voluptatum 146,Vestuário,3351.93
+147,Produto Voluptatum 147,Casa e Decoração,1201.04
+148,Produto Dicta 148,Beleza,663.08
+149,Produto Reiciendis 149,Livros,1506.99
+150,Produto Hic 150,Casa e Decoração,4645.8
+151,Produto Modi 151,Eletrônicos,56.48
+152,Produto Reprehenderit 152,Esportes,4992.29
+153,Produto Architecto 153,Eletrônicos,375.57
+154,Produto Dolor 154,Vestuário,2534.36
+155,Produto Ullam 155,Vestuário,4666.96
+156,Produto Commodi 156,Eletrônicos,4397.56
+157,Produto Tenetur 157,Casa e Decoração,1432.09
+158,Produto Ut 158,Beleza,4170.39
+159,Produto Placeat 159,Livros,1519.56
+160,Produto Nulla 160,Livros,2649.41
+161,Produto Illo 161,Livros,4087.35
+162,Produto At 162,Casa e Decoração,4659.46
+163,Produto Omnis 163,Eletrônicos,4695.26
+164,Produto Fuga 164,Vestuário,1329.68
+165,Produto Eaque 165,Eletrônicos,3714.66
+166,Produto Amet 166,Vestuário,1369.02
+167,Produto Incidunt 167,Esportes,1061.04
+168,Produto Eos 168,Casa e Decoração,1025.95
+169,Produto Ipsum 169,Livros,4266.03
+170,Produto Aspernatur 170,Esportes,2447.77
+171,Produto Dolor 171,Eletrônicos,470.57
+172,Produto Eum 172,Beleza,4148.45
+173,Produto Quidem 173,Eletrônicos,27.69
+174,Produto Maiores 174,Vestuário,3189.2
+175,Produto Architecto 175,Casa e Decoração,816.29
+176,Produto Dolorem 176,Beleza,2762.89
+177,Produto Dolorem 177,Beleza,2808.93
+178,Produto Ratione 178,Eletrônicos,385.47
+179,Produto Similique 179,Livros,4520.6
+180,Produto Hic 180,Esportes,189.78
+181,Produto Nisi 181,Casa e Decoração,2916.72
+182,Produto Mollitia 182,Vestuário,2154.64
+183,Produto Labore 183,Eletrônicos,1548.21
+184,Produto Ducimus 184,Eletrônicos,4495.63
+185,Produto Occaecati 185,Vestuário,3413.51
+186,Produto Labore 186,Livros,522.94
+187,Produto Dolore 187,Esportes,4421.83
+188,Produto Eius 188,Beleza,4869.45
+189,Produto Eligendi 189,Livros,781.22
+190,Produto Deleniti 190,Vestuário,4324.38
+191,Produto Quasi 191,Vestuário,4408.27
+192,Produto Dolor 192,Eletrônicos,905.01
+193,Produto Soluta 193,Casa e Decoração,3914.11
+194,Produto Eveniet 194,Beleza,4013.15
+195,Produto Accusamus 195,Livros,4055.64
+196,Produto Deleniti 196,Casa e Decoração,804.4
+197,Produto Ad 197,Livros,549.4
+198,Produto Deleniti 198,Eletrônicos,4294.38
+199,Produto Iure 199,Vestuário,1005.87
+200,Produto Natus 200,Beleza,1754.8
+201,Produto Rem 201,Vestuário,1122.39
+202,Produto Corrupti 202,Livros,973.72
+203,Produto Esse 203,Casa e Decoração,1400.23
+204,Produto Enim 204,Eletrônicos,4834.78
+205,Produto Accusamus 205,Casa e Decoração,1762.22
+206,Produto Eum 206,Esportes,2004.4
+207,Produto Adipisci 207,Esportes,1662.44
+208,Produto Est 208,Eletrônicos,585.56
+209,Produto Eius 209,Casa e Decoração,901.05
+210,Produto Explicabo 210,Casa e Decoração,200.9
+211,Produto Nemo 211,Esportes,2178.47
+212,Produto Omnis 212,Livros,3934.28
+213,Produto Nulla 213,Beleza,3034.98
+214,Produto Atque 214,Esportes,587.07
+215,Produto Voluptate 215,Esportes,958.49
+216,Produto Cupiditate 216,Eletrônicos,3546.84
+217,Produto Velit 217,Eletrônicos,2604.4
+218,Produto Nobis 218,Esportes,3437.42
+219,Produto Odit 219,Livros,3687.82
+220,Produto Maiores 220,Vestuário,1827.47
+221,Produto Accusamus 221,Eletrônicos,4744.88
+222,Produto Nulla 222,Casa e Decoração,3119.55
+223,Produto Nobis 223,Livros,4241.6
+224,Produto Dicta 224,Livros,4501.23
+225,Produto Perferendis 225,Esportes,1553.33
+226,Produto Similique 226,Beleza,1637.65
+227,Produto Similique 227,Livros,1485.32
+228,Produto Laborum 228,Vestuário,967.28
+229,Produto Ipsam 229,Livros,4702.41
+230,Produto Expedita 230,Livros,3743.19
+231,Produto Aspernatur 231,Vestuário,3081.42
+232,Produto Doloribus 232,Casa e Decoração,2036.32
+233,Produto Hic 233,Eletrônicos,1526.34
+234,Produto Temporibus 234,Vestuário,2155.14
+235,Produto Maxime 235,Esportes,3037.24
+236,Produto Eos 236,Casa e Decoração,2330.29
+237,Produto Aspernatur 237,Beleza,3381.38
+238,Produto Beatae 238,Esportes,2371.2
+239,Produto Doloribus 239,Livros,856.76
+240,Produto Eveniet 240,Eletrônicos,1426.09
+241,Produto Repellendus 241,Livros,3168.37
+242,Produto Quos 242,Casa e Decoração,476.0
+243,Produto Facilis 243,Vestuário,3367.25
+244,Produto Placeat 244,Vestuário,4034.75
+245,Produto Dolores 245,Vestuário,131.88
+246,Produto Ex 246,Vestuário,4919.84
+247,Produto Aliquam 247,Esportes,4250.19
+248,Produto Esse 248,Eletrônicos,2282.53
+249,Produto Fugit 249,Livros,2882.6
+250,Produto Delectus 250,Livros,3484.81
+251,Produto Aperiam 251,Beleza,2004.27
+252,Produto Debitis 252,Vestuário,3283.73
+253,Produto Quis 253,Eletrônicos,4464.37
+254,Produto Impedit 254,Eletrônicos,3894.32
+255,Produto Officia 255,Vestuário,887.67
+256,Produto Atque 256,Livros,2594.61
+257,Produto Repellendus 257,Eletrônicos,2791.45
+258,Produto Ad 258,Eletrônicos,2287.74
+259,Produto Consectetur 259,Beleza,3341.21
+260,Produto Odit 260,Esportes,2981.31
+261,Produto Dolorem 261,Beleza,3067.14
+262,Produto Dolorem 262,Livros,4461.18
+263,Produto Ut 263,Beleza,4154.54
+264,Produto Delectus 264,Esportes,2235.11
+265,Produto Illum 265,Vestuário,3720.84
+266,Produto Asperiores 266,Beleza,2255.85
+267,Produto Minima 267,Vestuário,4200.92
+268,Produto Aspernatur 268,Casa e Decoração,3831.41
+269,Produto Nulla 269,Esportes,2428.14
+270,Produto Neque 270,Vestuário,1380.24
+271,Produto Facilis 271,Eletrônicos,3570.59
+272,Produto Ut 272,Vestuário,1365.86
+273,Produto Quisquam 273,Casa e Decoração,4466.2
+274,Produto Officiis 274,Eletrônicos,700.49
+275,Produto Corporis 275,Vestuário,1921.35
+276,Produto Pariatur 276,Vestuário,3535.03
+277,Produto Temporibus 277,Eletrônicos,2080.19
+278,Produto Tempora 278,Casa e Decoração,2717.63
+279,Produto Voluptas 279,Beleza,320.71
+280,Produto Possimus 280,Beleza,1953.49
+281,Produto Iste 281,Esportes,4730.85
+282,Produto Facilis 282,Eletrônicos,4285.09
+283,Produto Neque 283,Esportes,1908.1
+284,Produto Corrupti 284,Eletrônicos,4714.28
+285,Produto Soluta 285,Casa e Decoração,3769.84
+286,Produto Sapiente 286,Beleza,2695.72
+287,Produto Ducimus 287,Livros,2735.2
+288,Produto Fuga 288,Esportes,4490.08
+289,Produto Architecto 289,Beleza,1104.91
+290,Produto Molestiae 290,Beleza,2433.35
+291,Produto Magni 291,Beleza,1687.29
+292,Produto Tempore 292,Livros,3992.73
+293,Produto Quis 293,Livros,833.57
+294,Produto Eum 294,Beleza,4598.51
+295,Produto Quidem 295,Esportes,2675.28
+296,Produto Nulla 296,Beleza,2963.54
+297,Produto Dolor 297,Livros,145.24
+298,Produto Veritatis 298,Livros,2148.78
+299,Produto Optio 299,Beleza,916.83
+300,Produto Suscipit 300,Casa e Decoração,1901.73

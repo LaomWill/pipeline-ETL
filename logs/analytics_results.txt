@@ -1,0 +1,88 @@
+--- RESULTADOS DAS CONSULTAS ANALÍTICAS ---
+
+--- 1. Faturamento total por mês ---
+order_month  faturamento
+    2025-04   6707931.01
+    2025-05  10593491.53
+    2025-06  10157595.12
+    2025-07  11060236.68
+    2025-08  10130545.49
+    2025-09  10390109.13
+    2025-10   9926134.62
+    2025-11  11473986.20
+    2025-12  10106354.16
+    2026-01  10523856.59
+    2026-02   9949321.19
+    2026-03  10507339.80
+    2026-04   3873035.51
+
+
+--- 2. Faturamento por categoria ---
+        category  faturamento
+       Vestuário  24084512.99
+     Eletrônicos  23429454.33
+          Livros  21524646.49
+          Beleza  20679987.34
+        Esportes  18699576.37
+Casa e Decoração  16981759.51
+
+
+--- 3. Quantidade de pedidos por estado ---
+state  total_pedidos
+   MS            474
+   PB            455
+   RS            427
+   AP            411
+   PI            397
+   MT            394
+   RR            390
+   RN            389
+   MG            388
+   SP            387
+   AM            381
+   RJ            375
+   BA            373
+   DF            366
+   RO            364
+   TO            358
+   AC            355
+   SC            352
+   ES            350
+   CE            350
+   SE            337
+   MA            334
+   PA            333
+   PR            327
+   AL            321
+   PE            310
+   GO            302
+
+
+--- 4. Ticket médio por cliente ---
+ customer_id        customer_name  ticket_medio
+        1766 Srta. Lavínia Castro      24961.45
+         876       Emanuella Melo      22992.55
+        2661        Otávio Campos      22041.35
+        1401   Maria Helena Alves      22041.35
+        1493         Diego Garcia      20536.20
+         872          Kevin Lopes      20065.75
+         142          Luan Vieira      19462.80
+         840        Letícia Nunes      19438.88
+        1796          Jade Novais      19381.16
+         182     Ana Júlia da Paz      19157.55
+
+
+--- 5. Top 10 produtos mais vendidos ---
+         product_name  total_vendido
+    Produto Debitis 2          235.0
+ Produto Deleniti 115          224.0
+       Produto Ad 258          223.0
+Produto Accusamus 205          218.0
+Produto Veritatis 298          215.0
+  Produto Eveniet 194          212.0
+  Produto Debitis 252          212.0
+     Produto Quae 135          211.0
+     Produto Iure 199          210.0
+     Produto Fuga 164          209.0
+
+

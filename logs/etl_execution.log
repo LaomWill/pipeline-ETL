@@ -1,0 +1,8 @@
+2026-04-13 06:45:04,043 - INFO - --- Pipeline ETL Iniciado ---
+2026-04-13 06:45:04,043 - INFO - Iniciando fase de Extração...
+2026-04-13 06:45:04,071 - INFO - Extraídos: 3000 clientes, 300 produtos, 10000 pedidos, 20000 itens.
+2026-04-13 06:45:04,071 - INFO - Iniciando fase de Transformação...
+2026-04-13 06:45:04,118 - INFO - Transformação concluída com sucesso.
+2026-04-13 06:45:04,118 - INFO - Iniciando fase de Carga no DuckDB: ecommerce_etl/data/ecommerce_analytics.duckdb
+2026-04-13 06:45:04,284 - INFO - Carga concluída com sucesso.
+2026-04-13 06:45:04,284 - INFO - --- Pipeline ETL Finalizado com sucesso! Duração: 0:00:00.241445 ---
